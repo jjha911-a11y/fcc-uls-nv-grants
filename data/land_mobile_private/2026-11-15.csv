@@ -1,0 +1,4 @@
+call_sign,radio_service_code,license_status,grant_date,effective_date,last_action_date,cancellation_date,expired_date,entity_name,first_name,last_name,city,state,zip_code,unique_system_identifier,uls_file_number,source_file,source_day
+WQGG924,PW,A,11/09/2026,11/09/2026,11/09/2026,,01/16/2037,Clark County Regional Flood Control District,,,Las Vegas,NV,891064511,2873561,0011819899,l_lp_mon.zip,mon
+WQGG807,PW,A,11/09/2026,11/09/2026,11/09/2026,,01/12/2037,Clark County Regional Flood Control District,,,Las Vegas,NV,891064511,2873320,0010128836,l_lp_mon.zip,mon
+WQGG806,PW,A,11/09/2026,11/09/2026,11/09/2026,,01/12/2037,Clark County Regional Flood Control District,,,Las Vegas,NV,891064511,2873319,0012249127,l_lp_mon.zip,mon
