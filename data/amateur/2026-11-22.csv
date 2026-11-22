@@ -1,0 +1,22 @@
+call_sign,radio_service_code,license_status,grant_date,effective_date,last_action_date,cancellation_date,expired_date,entity_name,first_name,last_name,city,state,zip_code,unique_system_identifier,uls_file_number,source_file,source_day
+KM7INB,HA,A,11/16/2026,11/16/2026,11/16/2026,,11/16/2036,"OSullivan, David P",David,OSullivan,Las Vegas,NV,89129,5390016,,l_am_mon.zip,mon
+KE7KLV,HA,A,11/17/2026,11/17/2026,11/17/2026,,01/19/2037,"Hahn, Jeffrey J",Jeffrey,Hahn,Las Vegas,NV,89122,2874765,0002884743,l_am_tue.zip,tue
+KG7OZM,HA,E,11/14/2014,11/18/2014,11/17/2026,11/17/2026,11/14/2024,"Robinson, Stephen G",Stephen,Robinson,Pahrump,NV,89048,3647918,0006551613,l_am_tue.zip,tue
+KG7VKR,HA,A,11/17/2026,11/17/2026,11/17/2026,,11/17/2036,"Guillermo, Michael C",Michael,Guillermo,Las Vegas,NV,89122,3725767,0006907809,l_am_tue.zip,tue
+KM7HAX,HA,C,07/16/2026,07/16/2026,11/17/2026,11/17/2026,07/16/2036,"Gordon, Donette P",Donette,Gordon,Mesquite,NV,890277610,5334141,,l_am_tue.zip,tue
+WA7UEA,HV,A,11/17/2026,11/17/2026,11/17/2026,,11/17/2036,"Gordon, Donette",Donette,Gordon,Mesquite,NV,890277610,5392224,,l_am_tue.zip,tue
+WA7VGN,HA,E,09/12/2014,09/12/2014,11/18/2026,11/18/2026,11/16/2024,"CAMP, RICHARD H",RICHARD,CAMP,LAS VEGAS,NV,89149,864157,0006458623,l_am_wed.zip,wed
+KB9NLB,HA,A,11/18/2026,11/18/2026,11/18/2026,,07/26/2036,"TRINOSKY, KEVIN M",KEVIN,TRINOSKY,Las Vegas,NV,89131,411226,0012278479,l_am_wed.zip,wed
+KA7FNB,HA,E,09/18/2014,09/18/2014,11/18/2026,11/18/2026,11/17/2024,"JACKSON, CURKLIN E",CURKLIN,JACKSON,LAS VEGAS,NV,89104,310442,0006466016,l_am_wed.zip,wed
+KM7IOL,HA,A,11/18/2026,11/18/2026,11/18/2026,,11/18/2036,"Newton, Michael R",Michael,Newton,Pahrump,NV,89048,5393861,,l_am_wed.zip,wed
+KM7GDY,HA,A,05/27/2026,11/19/2026,11/19/2026,,05/27/2036,"Pollman, Susan",Susan,Pollman,Las Vegas,NV,891090445,5310367,0012290700,l_am_thu.zip,thu
+KM7IPC,HA,A,11/19/2026,11/19/2026,11/19/2026,,11/19/2036,"Volz, Derek",Derek,Volz,Las Vegas,NV,89178,5395226,,l_am_thu.zip,thu
+KM7IPR,HA,A,11/20/2026,11/20/2026,11/20/2026,,11/20/2036,"Went, Joseph",Joseph,Went,Las Vegas,NV,89131,5396481,,l_am_fri.zip,fri
+KM7IPU,HA,A,11/20/2026,11/20/2026,11/20/2026,,11/20/2036,"Pama, Matthew Jericho V",Matthew Jericho,Pama,Las Vegas,NV,89108,5396558,,l_am_fri.zip,fri
+KY7ATO,HV,A,04/07/2026,11/20/2026,11/20/2026,,04/07/2036,"Yatteau, Nicholas J",Nicholas,Yatteau,Las Vegas,NV,89105,5281718,0012296114,l_am_fri.zip,fri
+KM7FHG,HA,A,04/09/2026,11/20/2026,11/20/2026,,04/09/2036,"Drader, Jeffrey B",Jeffrey,Drader,Henderson,NV,89053,5283201,0012296112,l_am_fri.zip,fri
+KM7HQS,HA,A,09/12/2026,11/20/2026,11/20/2026,,09/12/2036,"Porter, Thomas A",Thomas,Porter,Las Vegas,NV,89149,5357046,0012296113,l_am_fri.zip,fri
+KE7CGP,HA,E,10/17/2014,10/17/2014,11/21/2026,11/21/2026,11/19/2024,"Van Dyken, Dale R",Dale,Van Dyken,Henderson,NV,89012,2672434,0001944783,l_am_sat.zip,sat
+KE7CGO,HA,E,11/14/2014,11/14/2014,11/21/2026,11/21/2026,11/19/2024,"Edwards, Victor M",Victor,Edwards,HENDERSON,NV,89014,2672433,0006547352,l_am_sat.zip,sat
+KM7IQF,HA,A,11/21/2026,11/21/2026,11/21/2026,,11/21/2036,"Volz, Ricky",Ricky,Volz,Henderson,NV,89044,5397457,,l_am_sat.zip,sat
+KM7IQG,HA,A,11/21/2026,11/21/2026,11/21/2026,,11/21/2036,"Pollman, Mark",Mark,Pollman,Las Vegas,NV,89109,5397458,,l_am_sat.zip,sat

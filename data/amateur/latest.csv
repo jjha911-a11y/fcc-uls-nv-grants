@@ -1,18 +1,22 @@
 call_sign,radio_service_code,license_status,grant_date,effective_date,last_action_date,cancellation_date,expired_date,entity_name,first_name,last_name,city,state,zip_code,unique_system_identifier,uls_file_number,source_file,source_day
-KK7VET,HA,A,09/05/2024,11/09/2026,11/09/2026,,09/05/2034,"Jones, Kimberly A",Kimberly,Jones,Henderson,NV,89015,5007004,0012253470,l_am_mon.zip,mon
-K7ILO,HV,A,01/04/2023,11/11/2026,11/11/2026,,01/04/2033,"KINCHELOW JR, HAROLD L",HAROLD,KINCHELOW,LAS VEGAS,NV,89135,3431473,0011020116,l_am_wed.zip,wed
-KB7EK,HA,A,08/08/2023,11/11/2026,11/11/2026,,11/02/2033,"NOTCH, JAMES F",JAMES,NOTCH,Mesquite,NV,89034,381637,9705070228,l_am_wed.zip,wed
-KC7UBY,HA,A,11/13/2026,11/13/2026,11/13/2026,,01/13/2037,"KNIESS, LINDA J",LINDA,KNIESS,HENDERSON,NV,89014,476638,0012257276,l_am_fri.zip,fri
-N4DJP,HA,A,11/13/2026,11/13/2026,11/13/2026,,01/02/2037,"Keyes Jr., Robert E",ROBERT,KEYES,Henderson,NV,89052,686424,9701020634,l_am_fri.zip,fri
-K6MWS,HV,A,04/18/2017,11/13/2026,11/13/2026,,07/06/2027,"Schuler, Michael W",Michael,Schuler,Pahrump,NV,89048,2926043,,l_am_fri.zip,fri
-KE8ITF,HA,A,02/06/2018,11/13/2026,11/13/2026,,02/06/2028,"Cordingley, Adam C",Adam,Cordingley,North Las Vegas,NV,890852306,3998645,0009751569,l_am_fri.zip,fri
-KG7OYS,HA,E,11/12/2014,11/12/2014,11/14/2026,11/14/2026,11/12/2024,"Williams, DeShawn B",DeShawn,Williams,Las Vegas,NV,89107,3647101,0006541407,l_am_sat.zip,sat
-KG7OYO,HA,E,11/12/2014,11/12/2014,11/14/2026,11/14/2026,11/12/2024,"Menichelli, John M",John,Menichelli,Henderson,NV,89011,3647048,0006541421,l_am_sat.zip,sat
-KG7OYK,HA,E,11/12/2014,06/24/2016,11/14/2026,11/14/2026,11/12/2024,"Rockwell, Percy S",Percy,Rockwell,Las Vegas,NV,89122,3647044,0007317389,l_am_sat.zip,sat
-KG7OYH,HA,E,11/12/2014,11/12/2014,11/14/2026,11/14/2026,11/12/2024,"Demetros, Christos A",Christos,Demetros,Las Vegas,NV,89123,3647041,0006541409,l_am_sat.zip,sat
-KG7OYD,HA,E,11/12/2014,11/13/2014,11/14/2026,11/14/2026,11/12/2024,"Wiles, Linda J",Linda,Wiles,North Las Vegas,NV,89031,3647037,0006541403,l_am_sat.zip,sat
-KG7OYC,HA,E,11/12/2014,11/12/2014,11/14/2026,11/14/2026,11/12/2024,"James Jr, Levi A",Levi,James,Las Vegas,NV,891400301,3647036,0006541401,l_am_sat.zip,sat
-KG7OYA,HA,E,11/12/2014,11/12/2014,11/14/2026,11/14/2026,11/12/2024,"Romansky, Mark",Mark,Romansky,Henderson,NV,89074,3647034,0006541399,l_am_sat.zip,sat
-KG7OXX,HA,E,11/12/2014,11/12/2014,11/14/2026,11/14/2026,11/12/2024,"Mitchell, Michael S",Michael,Mitchell,North Las Vegas,NV,89084,3647031,0006541396,l_am_sat.zip,sat
-K2DIX,HV,A,11/14/2026,11/14/2026,11/14/2026,,11/14/2036,"KELLER, DIXON W",DIXON,KELLER,Las Vegas,NV,89148,5389354,,l_am_sat.zip,sat
-KM7IGV,HA,C,10/27/2026,10/27/2026,11/14/2026,11/14/2026,10/27/2036,"KELLER, DIXON W",DIXON,KELLER,Las Vegas,NV,89148,5376305,,l_am_sat.zip,sat
+KM7INB,HA,A,11/16/2026,11/16/2026,11/16/2026,,11/16/2036,"OSullivan, David P",David,OSullivan,Las Vegas,NV,89129,5390016,,l_am_mon.zip,mon
+KE7KLV,HA,A,11/17/2026,11/17/2026,11/17/2026,,01/19/2037,"Hahn, Jeffrey J",Jeffrey,Hahn,Las Vegas,NV,89122,2874765,0002884743,l_am_tue.zip,tue
+KG7OZM,HA,E,11/14/2014,11/18/2014,11/17/2026,11/17/2026,11/14/2024,"Robinson, Stephen G",Stephen,Robinson,Pahrump,NV,89048,3647918,0006551613,l_am_tue.zip,tue
+KG7VKR,HA,A,11/17/2026,11/17/2026,11/17/2026,,11/17/2036,"Guillermo, Michael C",Michael,Guillermo,Las Vegas,NV,89122,3725767,0006907809,l_am_tue.zip,tue
+KM7HAX,HA,C,07/16/2026,07/16/2026,11/17/2026,11/17/2026,07/16/2036,"Gordon, Donette P",Donette,Gordon,Mesquite,NV,890277610,5334141,,l_am_tue.zip,tue
+WA7UEA,HV,A,11/17/2026,11/17/2026,11/17/2026,,11/17/2036,"Gordon, Donette",Donette,Gordon,Mesquite,NV,890277610,5392224,,l_am_tue.zip,tue
+WA7VGN,HA,E,09/12/2014,09/12/2014,11/18/2026,11/18/2026,11/16/2024,"CAMP, RICHARD H",RICHARD,CAMP,LAS VEGAS,NV,89149,864157,0006458623,l_am_wed.zip,wed
+KB9NLB,HA,A,11/18/2026,11/18/2026,11/18/2026,,07/26/2036,"TRINOSKY, KEVIN M",KEVIN,TRINOSKY,Las Vegas,NV,89131,411226,0012278479,l_am_wed.zip,wed
+KA7FNB,HA,E,09/18/2014,09/18/2014,11/18/2026,11/18/2026,11/17/2024,"JACKSON, CURKLIN E",CURKLIN,JACKSON,LAS VEGAS,NV,89104,310442,0006466016,l_am_wed.zip,wed
+KM7IOL,HA,A,11/18/2026,11/18/2026,11/18/2026,,11/18/2036,"Newton, Michael R",Michael,Newton,Pahrump,NV,89048,5393861,,l_am_wed.zip,wed
+KM7GDY,HA,A,05/27/2026,11/19/2026,11/19/2026,,05/27/2036,"Pollman, Susan",Susan,Pollman,Las Vegas,NV,891090445,5310367,0012290700,l_am_thu.zip,thu
+KM7IPC,HA,A,11/19/2026,11/19/2026,11/19/2026,,11/19/2036,"Volz, Derek",Derek,Volz,Las Vegas,NV,89178,5395226,,l_am_thu.zip,thu
+KM7IPR,HA,A,11/20/2026,11/20/2026,11/20/2026,,11/20/2036,"Went, Joseph",Joseph,Went,Las Vegas,NV,89131,5396481,,l_am_fri.zip,fri
+KM7IPU,HA,A,11/20/2026,11/20/2026,11/20/2026,,11/20/2036,"Pama, Matthew Jericho V",Matthew Jericho,Pama,Las Vegas,NV,89108,5396558,,l_am_fri.zip,fri
+KY7ATO,HV,A,04/07/2026,11/20/2026,11/20/2026,,04/07/2036,"Yatteau, Nicholas J",Nicholas,Yatteau,Las Vegas,NV,89105,5281718,0012296114,l_am_fri.zip,fri
+KM7FHG,HA,A,04/09/2026,11/20/2026,11/20/2026,,04/09/2036,"Drader, Jeffrey B",Jeffrey,Drader,Henderson,NV,89053,5283201,0012296112,l_am_fri.zip,fri
+KM7HQS,HA,A,09/12/2026,11/20/2026,11/20/2026,,09/12/2036,"Porter, Thomas A",Thomas,Porter,Las Vegas,NV,89149,5357046,0012296113,l_am_fri.zip,fri
+KE7CGP,HA,E,10/17/2014,10/17/2014,11/21/2026,11/21/2026,11/19/2024,"Van Dyken, Dale R",Dale,Van Dyken,Henderson,NV,89012,2672434,0001944783,l_am_sat.zip,sat
+KE7CGO,HA,E,11/14/2014,11/14/2014,11/21/2026,11/21/2026,11/19/2024,"Edwards, Victor M",Victor,Edwards,HENDERSON,NV,89014,2672433,0006547352,l_am_sat.zip,sat
+KM7IQF,HA,A,11/21/2026,11/21/2026,11/21/2026,,11/21/2036,"Volz, Ricky",Ricky,Volz,Henderson,NV,89044,5397457,,l_am_sat.zip,sat
+KM7IQG,HA,A,11/21/2026,11/21/2026,11/21/2026,,11/21/2036,"Pollman, Mark",Mark,Pollman,Las Vegas,NV,89109,5397458,,l_am_sat.zip,sat
