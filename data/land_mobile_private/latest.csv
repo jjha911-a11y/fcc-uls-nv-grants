@@ -1,11 +1,5 @@
 call_sign,radio_service_code,license_status,grant_date,effective_date,last_action_date,cancellation_date,expired_date,entity_name,first_name,last_name,city,state,zip_code,unique_system_identifier,uls_file_number,source_file,source_day
-WSPG258,IG,A,11/16/2026,11/16/2026,11/16/2026,,11/16/2036,Aliante Golf Club,,,North Las Vegas,NV,89084,5390031,0012169786,l_lp_mon.zip,mon
-WQGI724,PW,A,11/17/2026,11/17/2026,11/17/2026,,01/30/2037,Clark County Regional Flood Control District,,,Las Vegas,NV,891064511,2877290,0010288965,l_lp_tue.zip,tue
-WSKD593,IG,A,09/23/2025,09/23/2025,11/17/2026,,09/23/2035,SUMMIT FIRE & SECURITY LLC,,,LAS VEGAS,NV,89118,5201960,0011756816,l_lp_tue.zip,tue
-WQYN501,IG,A,11/19/2026,11/19/2026,11/19/2026,,11/17/2036,NAV-LVH LLC,,,Las Vegas,NV,89109,3867440,0012278395,l_lp_thu.zip,thu
-WQGI726,PW,A,11/20/2026,11/20/2026,11/20/2026,,01/30/2037,Clark County Regional Flood Control District,,,Las Vegas,NV,891064511,2877292,0011937868,l_lp_fri.zip,fri
-WQGI727,PW,A,11/20/2026,11/20/2026,11/20/2026,,01/30/2037,Clark County Regional Flood Control District,,,Las Vegas,NV,891064511,2877294,0011039288,l_lp_fri.zip,fri
-WQGI729,PW,A,11/20/2026,11/20/2026,11/20/2026,,01/30/2037,Clark County Regional Flood Control District,,,Las Vegas,NV,89106,2877296,0012207398,l_lp_fri.zip,fri
-WQGI732,PW,A,11/20/2026,11/20/2026,11/20/2026,,01/30/2037,Clark County Regional Flood Control District,,,Las Vegas,NV,89106,2877299,0009013558,l_lp_fri.zip,fri
-WQGI733,PW,A,11/20/2026,11/20/2026,11/20/2026,,01/30/2037,Clark County Regional Flood Control District,,,Las Vegas,NV,89106,2877300,0011656368,l_lp_fri.zip,fri
-WQFV795,IG,A,08/18/2026,11/20/2026,11/20/2026,,10/17/2036,Eagle Aviation Resources dba Atlantic Aviation LAS,,,LAS VEGAS,NV,89169,2852002,0012173301,l_lp_fri.zip,fri
+WSPQ750,IG,A,11/24/2026,11/24/2026,11/24/2026,,11/24/2036,CCSD Roy W. Martin Middle School,,,Las Vegas,NV,89101,5399393,0012300079,l_lp_tue.zip,tue
+WQGG926,PW,A,11/24/2026,11/24/2026,11/24/2026,,01/16/2037,Clark County Regional Flood Control District,,,Las Vegas,NV,891064511,2873563,0012249133,l_lp_tue.zip,tue
+WSPG258,IG,A,11/16/2026,11/16/2026,11/25/2026,,11/16/2036,Aliante Golf Club,,,North Las Vegas,NV,89084,5390031,0012169786,l_lp_wed.zip,wed
+WQYW334,IG,A,11/26/2026,11/26/2026,11/26/2026,,02/09/2037,CTC Crushing,,,Las Vegas,NV,89119,3888983,0007615701,l_lp_thu.zip,thu

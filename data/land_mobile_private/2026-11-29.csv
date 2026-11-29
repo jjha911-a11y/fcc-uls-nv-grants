@@ -1,0 +1,5 @@
+call_sign,radio_service_code,license_status,grant_date,effective_date,last_action_date,cancellation_date,expired_date,entity_name,first_name,last_name,city,state,zip_code,unique_system_identifier,uls_file_number,source_file,source_day
+WSPQ750,IG,A,11/24/2026,11/24/2026,11/24/2026,,11/24/2036,CCSD Roy W. Martin Middle School,,,Las Vegas,NV,89101,5399393,0012300079,l_lp_tue.zip,tue
+WQGG926,PW,A,11/24/2026,11/24/2026,11/24/2026,,01/16/2037,Clark County Regional Flood Control District,,,Las Vegas,NV,891064511,2873563,0012249133,l_lp_tue.zip,tue
+WSPG258,IG,A,11/16/2026,11/16/2026,11/25/2026,,11/16/2036,Aliante Golf Club,,,North Las Vegas,NV,89084,5390031,0012169786,l_lp_wed.zip,wed
+WQYW334,IG,A,11/26/2026,11/26/2026,11/26/2026,,02/09/2037,CTC Crushing,,,Las Vegas,NV,89119,3888983,0007615701,l_lp_thu.zip,thu
