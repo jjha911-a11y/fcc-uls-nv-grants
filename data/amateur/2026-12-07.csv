@@ -1,0 +1,10 @@
+call_sign,radio_service_code,license_status,grant_date,effective_date,last_action_date,cancellation_date,expired_date,entity_name,first_name,last_name,city,state,zip_code,unique_system_identifier,uls_file_number,source_file,source_day
+WO2V,HV,A,12/01/2026,12/01/2026,12/01/2026,,12/01/2036,"OFRIA III, JOHN",JOHN,OFRIA,LAS VEGAS,NV,89148,5403458,,l_am_tue.zip,tue
+NJ7O,HV,C,09/11/2026,09/11/2026,12/01/2026,12/01/2026,09/11/2036,"OFRIA III, JOHN",JOHN,OFRIA,LAS VEGAS,NV,89148,5355599,,l_am_tue.zip,tue
+KM4GWF,HA,A,12/02/2026,12/02/2026,12/02/2026,,12/24/2034,"Hintze, Kyle D",Kyle,Hintze,Las Vegas,NV,89123,3658405,0012309048,l_am_wed.zip,wed
+KO6GUY,HV,A,05/01/2020,12/03/2026,12/03/2026,,05/01/2030,"KO, FRANK",FRANK,KO,Henderson,NV,89011,4275844,0009132690,l_am_thu.zip,thu
+KK7EZ,HV,A,12/04/2026,12/04/2026,12/04/2026,,12/04/2036,"Suica, Samuel T",Samuel,Suica,LAS VEGAS,NV,891295008,5406473,,l_am_fri.zip,fri
+KK7HIA,HA,C,07/06/2022,06/24/2025,12/04/2026,12/04/2026,07/06/2032,"Suica, Samuel T",Samuel,Suica,LAS VEGAS,NV,891295008,4631450,0011622703,l_am_fri.zip,fri
+N6ABB,HV,A,07/27/2024,12/04/2026,12/04/2026,,07/27/2034,"Cloyd, Robert C",Robert,Cloyd,Henderson,NV,89002,4987648,,l_am_fri.zip,fri
+KG7PMZ,HA,E,12/02/2014,12/02/2014,12/05/2026,12/05/2026,12/02/2024,"Wilson, John R",John,Wilson,Las Vegas,NV,89108,3652465,0006566206,l_am_sat.zip,sat
+NL7NL,HA,E,11/22/2016,11/22/2016,12/05/2026,12/05/2026,12/01/2024,"THOMPSON, DOUGLAS C",DOUGLAS,THOMPSON,Henderson,NV,89014,770880,9407063815,l_am_sat.zip,sat
