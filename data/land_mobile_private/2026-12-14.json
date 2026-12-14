@@ -1,0 +1,47 @@
+{
+  "target": "land_mobile_private",
+  "run_date": "2026-12-14",
+  "record_count": 2,
+  "records": [
+    {
+      "call_sign": "WIK303",
+      "radio_service_code": "IG",
+      "license_status": "A",
+      "grant_date": "12/09/2026",
+      "effective_date": "12/09/2026",
+      "last_action_date": "12/09/2026",
+      "cancellation_date": "",
+      "expired_date": "08/21/2036",
+      "entity_name": "Comm Enterprises, LLC",
+      "first_name": "",
+      "last_name": "",
+      "city": "Las Vegas",
+      "state": "NV",
+      "zip_code": "89119",
+      "unique_system_identifier": "1645027",
+      "uls_file_number": "0012188683",
+      "source_file": "l_lp_wed.zip",
+      "source_day": "wed"
+    },
+    {
+      "call_sign": "WSQB526",
+      "radio_service_code": "IG",
+      "license_status": "A",
+      "grant_date": "12/11/2026",
+      "effective_date": "12/11/2026",
+      "last_action_date": "12/11/2026",
+      "cancellation_date": "",
+      "expired_date": "12/11/2036",
+      "entity_name": "SymmetriLux Lighting LLC",
+      "first_name": "",
+      "last_name": "",
+      "city": "LAS VEGAS",
+      "state": "NV",
+      "zip_code": "89144",
+      "unique_system_identifier": "5411306",
+      "uls_file_number": "0012254972",
+      "source_file": "l_lp_fri.zip",
+      "source_day": "fri"
+    }
+  ]
+}

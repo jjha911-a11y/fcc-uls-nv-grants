@@ -1,0 +1,3 @@
+call_sign,radio_service_code,license_status,grant_date,effective_date,last_action_date,cancellation_date,expired_date,entity_name,first_name,last_name,city,state,zip_code,unique_system_identifier,uls_file_number,source_file,source_day
+WIK303,IG,A,12/09/2026,12/09/2026,12/09/2026,,08/21/2036,"Comm Enterprises, LLC",,,Las Vegas,NV,89119,1645027,0012188683,l_lp_wed.zip,wed
+WSQB526,IG,A,12/11/2026,12/11/2026,12/11/2026,,12/11/2036,SymmetriLux Lighting LLC,,,LAS VEGAS,NV,89144,5411306,0012254972,l_lp_fri.zip,fri
