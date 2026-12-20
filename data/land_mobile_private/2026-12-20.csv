@@ -1,0 +1,10 @@
+call_sign,radio_service_code,license_status,grant_date,effective_date,last_action_date,cancellation_date,expired_date,entity_name,first_name,last_name,city,state,zip_code,unique_system_identifier,uls_file_number,source_file,source_day
+WSJV790,YG,T,08/30/2025,08/30/2025,12/13/2026,08/30/2026,08/30/2035,THE KROGER CO.,,,HENDERSON,NV,89052,5190897,0011704164,l_lp_sun.zip,sun
+WQYR717,IG,A,12/14/2026,12/14/2026,12/14/2026,,12/23/2036,CCSD Advanced Technologies Academy,,,Las Vegas,NV,89106,3877135,0012195793,l_lp_mon.zip,mon
+WQPY268,IG,A,08/04/2022,12/15/2026,12/15/2026,,09/17/2032,"Switch, Ltd",,,Las Vegas,NV,89118,3409571,0012079548,l_lp_tue.zip,tue
+WRFD540,IG,A,02/06/2020,12/15/2026,12/15/2026,,02/06/2030,Pinecrest Academy Sloan Canyon,,,HENDERSON,NV,89044,4247952,0012199314,l_lp_tue.zip,tue
+WQYZ495,IG,A,12/15/2026,12/15/2026,12/15/2026,,03/10/2037,ER at the Lakes,,,Las Vegas,NV,89148,3898663,0007652983,l_lp_tue.zip,tue
+WQBX481,IG,A,01/01/2025,12/15/2026,12/15/2026,,01/03/2035,"Wynn Las Vegas, LLC",,,Las Vegas,NV,89109,2683441,0012197765,l_lp_tue.zip,tue
+WQYY836,PW,A,12/16/2026,12/16/2026,12/16/2026,,03/07/2037,SOUTHERN NEVADA WATER SYSTEM,,,LAS VEGAS,NV,89153,3897394,0007687248,l_lp_wed.zip,wed
+WSQE209,IG,A,12/16/2026,12/16/2026,12/16/2026,,12/16/2036,"W Squared, LLC",,,Las Vegas,NV,89113,5415092,0012251460,l_lp_wed.zip,wed
+WSQE727,IG,A,12/17/2026,12/17/2026,12/17/2026,,12/17/2036,"TANDY GAMING, LLC",,,HENDERSON,NV,89044,5415860,0012195457,l_lp_thu.zip,thu

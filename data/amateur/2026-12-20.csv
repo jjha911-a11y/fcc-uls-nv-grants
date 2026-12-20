@@ -1,0 +1,16 @@
+call_sign,radio_service_code,license_status,grant_date,effective_date,last_action_date,cancellation_date,expired_date,entity_name,first_name,last_name,city,state,zip_code,unique_system_identifier,uls_file_number,source_file,source_day
+AJ7NK,HA,A,11/16/2020,12/14/2026,12/14/2026,,11/16/2030,"Siegert, Patrick M",Patrick,Siegert,Las Vegas,NV,89101,5412161,,l_am_mon.zip,mon
+KK7ZZM,HA,A,04/01/2025,12/14/2026,12/14/2026,,04/01/2035,"BROMLEY, BETHANY A",BETHANY,BROMLEY,Pahrump,NV,89048,5115178,0012328622,l_am_mon.zip,mon
+KN6MDH,HA,C,11/16/2020,12/14/2026,12/14/2026,12/14/2026,11/16/2030,"Siegert, Patrick M",Patrick,Siegert,Las Vegas,NV,89101,4354118,0012329709,l_am_mon.zip,mon
+WB6HLK,HA,E,09/22/2014,09/22/2014,12/15/2026,12/15/2026,12/12/2024,"MURPHY, MICHAEL W",MICHAEL,MURPHY,LAS VEGAS,NV,891171140,894680,0006469972,l_am_tue.zip,tue
+KE7FYA,HA,A,12/15/2026,12/15/2026,12/15/2026,,12/15/2036,"Graham, James T",James,Graham,Las Vegas,NV,89129,2771670,0002419053,l_am_tue.zip,tue
+KM7IYM,HA,A,12/15/2026,12/15/2026,12/15/2026,,12/15/2036,"Broadfoot, Joseph J",Joseph,Broadfoot,Pahrump,NV,89048,5413389,,l_am_tue.zip,tue
+KE6PCZ,HA,E,10/07/2014,10/07/2014,12/17/2026,12/17/2026,12/15/2024,"ULRICH, CHARLES F",CHARLES,ULRICH,Boulder City,NV,89005,558289,9412150319,l_am_thu.zip,thu
+KA7DVR,HA,A,08/01/2020,12/17/2026,12/17/2026,,08/04/2030,"SCHUMACHER, GEOFFREY M",GEOFFREY,SCHUMACHER,LAS VEGAS,NV,89166,310105,0004252289,l_am_thu.zip,thu
+KM7JCD,HA,A,12/17/2026,12/17/2026,12/17/2026,,12/17/2036,"Sanders, James",James,Sanders,North Las Vegas,NV,89031,5415559,,l_am_thu.zip,thu
+WB7PYX,HA,A,09/14/2017,12/18/2026,12/18/2026,,11/26/2027,"GRIFFIN, KENT E",KENT,GRIFFIN,Mesquite,NV,89027,900159,0012337466,l_am_fri.zip,fri
+KG7PUI,HA,E,12/17/2014,12/17/2014,12/19/2026,12/19/2026,12/17/2024,"DeBerardinis, Jessica L",Jessica,DeBerardinis,Logandale,NV,89021,3656577,0006587670,l_am_sat.zip,sat
+KG7PTE,HA,E,12/17/2014,12/17/2014,12/19/2026,12/19/2026,12/17/2024,"Sturgeon, Paul D",Paul,Sturgeon,Henderson,NV,89074,3656339,0006586745,l_am_sat.zip,sat
+KG7PTD,HA,E,12/17/2014,12/17/2014,12/19/2026,12/19/2026,12/17/2024,"Zinkil, Randy",Randy,Zinkil,Las Vegas,NV,89123,3656338,0006586744,l_am_sat.zip,sat
+KM7JDC,HA,A,12/19/2026,12/19/2026,12/19/2026,,12/19/2036,"Melchert, Richard J",Richard,Melchert,North Las Vegas,NV,89031,5417265,,l_am_sat.zip,sat
+KI7JSX,HA,A,12/19/2026,12/19/2026,12/19/2026,,01/24/2037,"Heller, John W",John,Heller,Las Vegas,NV,89131,3883904,0012336595,l_am_sat.zip,sat
